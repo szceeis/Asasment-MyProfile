@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "assesment"
+rootProject.name = "SellyApp"
 include(":app")
  

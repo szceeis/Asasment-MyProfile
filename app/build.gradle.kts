@@ -5,13 +5,13 @@ plugins {
 }
 
 android {
-    namespace = "my.liddy.assesment"
+    namespace = "my.selly.app"
     compileSdk {
         version = release(36)
     }
 
     defaultConfig {
-        applicationId = "my.liddy.assesment"
+        applicationId = "my.selly.app"
         minSdk = 27
         targetSdk = 36
         versionCode = 1
